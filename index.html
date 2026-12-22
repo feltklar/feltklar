@@ -1,5 +1,6 @@
+from pathlib import Path
 
-<!doctype html>
+html = """<!doctype html>
 <html lang="no">
 <head>
 <meta charset="utf-8">
@@ -63,7 +64,6 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 <a class="btn" href="#products" data-no="Se digitale produkter" data-en="Explore digital products">Se digitale produkter</a>
 </div>
 </div>
-
 <section id="products">
 <div class="wrap">
 <div class="section-head">
@@ -82,8 +82,8 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 <p data-no="Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én arbeidsbok." data-en="Track equipment, daily checks, operating hours, servicing, repairs and costs in one workbook.">Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én arbeidsbok.</p>
 <div class="price">149 kr</div>
 <div class="small" data-no="Engangsbetaling · digitale filer" data-en="One-time payment · digital files">Engangsbetaling · digitale filer</div>
-<a class="buy" href="CHECKOUT_URL_MASKINLOGGEN" data-no="Kjøp Maskinloggen" data-en="Buy Machine Logbook">Kjøp Maskinloggen</a>
-<p class="notice" data-no="Kjøpsknappen aktiveres når betalingslenken er satt inn." data-en="Checkout will be enabled when the payment link is added.">Kjøpsknappen aktiveres når betalingslenken er satt inn.</p>
+<a class="buy" href="https://feltklar.gumroad.com/l/maskinloggen" target="_blank" rel="noopener" data-no="Kjøp Maskinloggen" data-en="Buy Machine Logbook">Kjøp Maskinloggen</a>
+<p class="notice" data-no="Sikker betaling via Gumroad · digitale filer leveres etter kjøp." data-en="Secure checkout via Gumroad · digital files delivered after purchase.">Sikker betaling via Gumroad · digitale filer leveres etter kjøp.</p>
 </div>
 </article>
 <article class="card">
@@ -97,7 +97,6 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 </div>
 </div>
 </section>
-
 <section id="about" style="background:#eaf1f5">
 <div class="wrap">
 <div class="section-head">
@@ -112,13 +111,12 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 </div>
 </div>
 </section>
-
 <section id="contact">
 <div class="wrap">
 <div class="eyebrow" data-no="Spørsmål?" data-en="Questions?">Spørsmål?</div>
 <h2 data-no="Ta kontakt" data-en="Get in touch">Ta kontakt</h2>
-<p class="muted" data-no="Legg inn en egen e-postadresse før publisering." data-en="Add your business email address before publishing.">Legg inn en egen e-postadresse før publisering.</p>
-<p><a href="mailto:REPLACE_WITH_BUSINESS_EMAIL">REPLACE_WITH_BUSINESS_EMAIL</a></p>
+<p class="muted" data-no="Har du spørsmål om produktene våre? Ta gjerne kontakt." data-en="Have questions about our products? Feel free to contact us.">Har du spørsmål om produktene våre? Ta gjerne kontakt.</p>
+<p><a href="mailto:feltklar@gmail.com">feltklar@gmail.com</a></p>
 </div>
 </section>
 </main>
@@ -142,3 +140,7 @@ document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
+"""
+path = Path("/mnt/data/index.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created {path} ({path.stat().st_size} bytes)")
