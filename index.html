@@ -1,9 +1,14 @@
+
 <!doctype html>
 <html lang="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Praktiske digitale verktøy for maskiner, kjøretøy og små bedrifter.">
+<meta name="description" content="FeltKlar Maskinloggen – digital maskinlogg i Excel med PDF-veiledninger. Hold oversikt over driftstimer, service, reparasjoner og kostnader.">
+<meta name="theme-color" content="#10243a">
+<meta property="og:title" content="FeltKlar – Maskinloggen">
+<meta property="og:description" content="Få bedre oversikt over maskiner, driftstimer, service, reparasjoner og kostnader.">
+<meta property="og:type" content="website">
 <title>FELTKLAR — Smarte digitale verktøy</title>
 <style>
 :root{--navy:#10243a;--teal:#20c7c5;--ink:#172b3d;--muted:#64748b;--paper:#f4f7fa;--line:#dce5eb}
@@ -14,6 +19,8 @@ header{background:var(--navy);color:white;padding:22px max(22px,calc((100% - 112
 .brand span{color:var(--teal)}
 nav{display:flex;gap:22px;align-items:center}
 a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+html{scroll-behavior:smooth}
 nav a{color:#d7e3ed;font-size:14px}
 .lang{border:1px solid #527087;background:transparent;color:white;border-radius:8px;padding:8px 12px;cursor:pointer}
 .hero{background:linear-gradient(115deg,#10243a 0%,#183b55 70%,#125d68 100%);color:white;padding:76px 22px}
@@ -36,6 +43,12 @@ h2{font-size:32px;margin:6px 0 10px}
 .price{font-size:26px;font-weight:900;margin:12px 0}
 .small{font-size:13px;color:var(--muted)}
 .buy{display:inline-block;background:var(--navy);color:white;padding:11px 16px;border-radius:8px;font-weight:700;margin-top:12px}
+.product-list{padding-left:20px;margin:16px 0;color:var(--ink)}
+.product-list li{margin:6px 0}
+.faq{display:grid;gap:12px;max-width:850px}
+.faq details{background:white;border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{margin-bottom:0;color:var(--muted)}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
 .feature{background:white;padding:20px;border-radius:12px;border:1px solid var(--line)}
 footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
@@ -49,6 +62,7 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 <nav>
 <a href="#products" data-no="Produkter" data-en="Products">Produkter</a>
 <a href="#about" data-no="Om oss" data-en="About">Om oss</a>
+<a href="#faq" data-no="Spørsmål" data-en="FAQ">Spørsmål</a>
 <a href="#contact" data-no="Kontakt" data-en="Contact">Kontakt</a>
 <button class="lang" id="lang">EN</button>
 </nav>
@@ -77,7 +91,13 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 <div class="cardbody">
 <div class="tag">DIGITALT PRODUKT · EXCEL + PDF</div>
 <h3 data-no="Maskinloggen" data-en="Machine Logbook">Maskinloggen</h3>
-<p data-no="Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én arbeidsbok." data-en="Track equipment, daily checks, operating hours, servicing, repairs and costs in one workbook.">Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én arbeidsbok.</p>
+<p data-no="Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én praktisk arbeidsbok." data-en="Track equipment, daily checks, operating hours, servicing, repairs and costs in one practical workbook.">Hold oversikt over maskiner, daglig kontroll, driftstimer, service, reparasjoner og kostnader i én praktisk arbeidsbok.</p>
+<ul class="product-list">
+<li data-no="Maskinregister og daglig kontroll" data-en="Equipment register and daily checks">Maskinregister og daglig kontroll</li>
+<li data-no="Timelogg med automatisk timeberegning" data-en="Hour log with automatic hour calculation">Timelogg med automatisk timeberegning</li>
+<li data-no="Service, reparasjoner og kostnadsoversikt" data-en="Service, repairs and cost overview">Service, reparasjoner og kostnadsoversikt</li>
+<li data-no="PDF-brukerveiledning og mobilskjema" data-en="PDF user guide and mobile form">PDF-brukerveiledning og mobilskjema</li>
+</ul>
 <div class="price">149 kr</div>
 <div class="small" data-no="Engangsbetaling · digitale filer" data-en="One-time payment · digital files">Engangsbetaling · digitale filer</div>
 <a class="buy" href="https://feltklar.gumroad.com/l/maskinloggen" target="_blank" rel="noopener" data-no="Kjøp Maskinloggen" data-en="Buy Machine Logbook">Kjøp Maskinloggen</a>
@@ -109,6 +129,18 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 </div>
 </div>
 </section>
+<section id="faq" style="background:#eaf1f5">
+<div class="wrap">
+<div class="eyebrow" data-no="Vanlige spørsmål" data-en="Frequently asked questions">Vanlige spørsmål</div>
+<h2 data-no="Før du kjøper" data-en="Before you buy">Før du kjøper</h2>
+<div class="faq">
+<details><summary data-no="Hva får jeg når jeg kjøper?" data-en="What do I receive?">Hva får jeg når jeg kjøper?</summary><p data-no="Du får tilgang til FeltKlar Maskinloggen i Excel-format, en PDF-brukerveiledning og et PDF-mobilskjema. Filene leveres digitalt via Gumroad etter gjennomført betaling." data-en="You receive the FeltKlar Machine Logbook in Excel format, a PDF user guide and a PDF mobile form. Files are delivered digitally through Gumroad after payment.">Du får tilgang til FeltKlar Maskinloggen i Excel-format, en PDF-brukerveiledning og et PDF-mobilskjema. Filene leveres digitalt via Gumroad etter gjennomført betaling.</p></details>
+<details><summary data-no="Hvordan får jeg filene?" data-en="How do I get the files?">Hvordan får jeg filene?</summary><p data-no="Etter kjøpet viser Gumroad en nedlastingsside og sender kvittering til e-postadressen du oppgir." data-en="After purchase, Gumroad provides a download page and sends a receipt to the email address you provide.">Etter kjøpet viser Gumroad en nedlastingsside og sender kvittering til e-postadressen du oppgir.</p></details>
+<details><summary data-no="Må jeg ha Microsoft Excel?" data-en="Do I need Microsoft Excel?">Må jeg ha Microsoft Excel?</summary><p data-no="Arbeidsboken er laget for Excel. Andre regnearkprogrammer kan åpne Excel-filer, men enkelte funksjoner og nedtrekkslister kan oppføre seg annerledes." data-en="The workbook is designed for Excel. Other spreadsheet apps may open Excel files, but some features and dropdowns may behave differently.">Arbeidsboken er laget for Excel. Andre regnearkprogrammer kan åpne Excel-filer, men enkelte funksjoner og nedtrekkslister kan oppføre seg annerledes.</p></details>
+<details><summary data-no="Får jeg fysisk produkt eller abonnement?" data-en="Is this a physical product or subscription?">Får jeg fysisk produkt eller abonnement?</summary><p data-no="Nei. Dette er et digitalt engangskjøp. Ingen fysisk vare sendes." data-en="No. This is a one-time digital purchase. No physical item is shipped.">Nei. Dette er et digitalt engangskjøp. Ingen fysisk vare sendes.</p></details>
+</div>
+</div>
+</section>
 <section id="contact">
 <div class="wrap">
 <div class="eyebrow" data-no="Spørsmål?" data-en="Questions?">Spørsmål?</div>
@@ -123,7 +155,7 @@ footer{background:var(--navy);color:#d2e0e9;padding:34px 22px;font-size:13px}
 <b>FELTKLAR</b>
 <p data-no="Digitale verktøy for en enklere arbeidsdag." data-en="Digital tools for a smoother workday.">Digitale verktøy for en enklere arbeidsdag.</p>
 <p>© <span id="year"></span> FeltKlar. <span data-no="Alle rettigheter forbeholdt." data-en="All rights reserved.">Alle rettigheter forbeholdt.</span></p>
-<p data-no="Kjøpsvilkår, personvern og virksomhetsinformasjon må legges til før butikken åpner for betaling." data-en="Terms, privacy information and business details must be added before accepting payments.">Kjøpsvilkår, personvern og virksomhetsinformasjon må legges til før butikken åpner for betaling.</p>
+<p data-no="Betaling og digital levering håndteres av Gumroad. Les informasjonen som vises i kassen før du fullfører kjøpet. Spørsmål om produktet? Kontakt oss på e-post." data-en="Payment and digital delivery are handled by Gumroad. Review the information shown at checkout before completing your purchase. Product questions? Contact us by email.">Betaling og digital levering håndteres av Gumroad. Les informasjonen som vises i kassen før du fullfører kjøpet. Spørsmål om produktet? Kontakt oss på e-post.</p>
 </div>
 </footer>
 <script>
@@ -138,3 +170,4 @@ document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
+
